@@ -283,7 +283,7 @@ Multiple agents can drive Fusion at the same time (e.g. a fan-out where each age
 
 ### Screenshots
 
-After the final phase, call `get_product_shots` for presentation images. It handles everything automatically — artifact cleanup, FOV-aware framing, multiple views, visual style. See [docs/screenshots.md](docs/screenshots.md) for camera direction details.
+After the final phase, call `get_product_shots` for presentation images. It handles everything automatically — artifact cleanup, FOV-aware framing, multiple views, visual style. See [docs/screenshots.md](screenshots.md) for camera direction details.
 
 - **Validation during builds**: `get_screenshot` (quick, 1024x1024, as-is)
 - **Final presentation**: `get_product_shots` (2048x2048, cleaned up, multiple views)

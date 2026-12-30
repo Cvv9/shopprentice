@@ -155,4 +155,4 @@ comp.features.extrudeFeatures.add(ext_cheek)
 # Repeat for far-side cheek waste (offset by br_cheek + br_slot_w)
 ```
 
-**See also:** Mortise and Tenon rules in [woodworking.md](../commands/woodworking.md) for blind mortise joints.
+**See also:** Mortise and Tenon rules in [woodworking.md](../../commands/woodworking.md) for blind mortise joints.

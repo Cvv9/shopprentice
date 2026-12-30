@@ -126,4 +126,4 @@ ext_input.participantBodies = [side_body]
 comp.features.extrudeFeatures.add(ext_input)
 ```
 
-**See also:** Tongue and Groove rules in [woodworking.md](../commands/woodworking.md) for slat infill joints.
+**See also:** Tongue and Groove rules in [woodworking.md](../../commands/woodworking.md) for slat infill joints.

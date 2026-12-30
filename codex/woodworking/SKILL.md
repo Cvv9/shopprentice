@@ -7,7 +7,7 @@ metadata:
 
 # ShopPrentice For Codex
 
-ShopPrentice's primary operating rules live in [`WOODWORKING.md`](WOODWORKING.md). Read that file first when this skill is invoked. It is a generated local copy of the canonical `commands/woodworking.md`, with the user's screenshot-mode config applied at install time.
+ShopPrentice's primary operating rules live in `WOODWORKING.md`. Read that file first when this skill is invoked. It is a generated local copy of the canonical [`commands/woodworking.md`](../../commands/woodworking.md), with the user's screenshot-mode config applied at install time.
 
 Then load only the supporting references you need from the ShopPrentice repo:
 
